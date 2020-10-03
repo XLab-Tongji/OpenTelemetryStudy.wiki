@@ -1,4 +1,4 @@
-####API Specification
+#### API Specification
 
 - [Baggage](https://github.com/XLab-Tongji/OpenTelemetryStudy/wiki/Baggage-API)
   - [Propagators](https://github.com/XLab-Tongji/OpenTelemetryStudy/wiki/Propagators-API)
