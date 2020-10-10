@@ -144,7 +144,7 @@ SDK必须允许用户实现和配置定制处理器，并为高级场景(如标�
 
 下面的图表显示了SpanProcessor与SDK中其他组件的关系：
 
-<img src="image/SpanProcessor-SDK.png" style="zoom:80%;" />
+<img src="https://ftp.bmp.ovh/imgs/2020/10/253059061351c047.png" style="zoom:80%;" />
 
 #### Interface definition
 
