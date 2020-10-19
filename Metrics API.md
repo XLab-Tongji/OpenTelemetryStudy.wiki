@@ -24,7 +24,7 @@ Grouping instruments 在语义上比adding instruments 能捕获更多的信息�
 
 ### Metric Instruments
 
-metric measurement是一种用于采集API中raw measurements值的设备。
+metric instruments是一种用于采集API中raw measurements值的设备。
 
 instruments是通过调用Meter API来创建和定义的，Meter API是SDK的面向用户的入口点。
 
